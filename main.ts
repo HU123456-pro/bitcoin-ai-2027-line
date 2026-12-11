@@ -1,9 +1,10 @@
 // One Line for 2027: Bitcoin and AI — make.fun entry.
 // Writes this entry's text to /output/entry.txt.
-// Craft note:
+// Craft note (revision):
 // The call is deliberately two-sided but falsifiable: a volume claim about
 // agent-settled payments plus the concrete chokepoint, first-wallet approval,
-// that keeps it honest.
+// that keeps it honest. "Settle" vs "initiate" carries the asymmetry; a
+// vaguer verb like "use" would make the prediction untestable.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
